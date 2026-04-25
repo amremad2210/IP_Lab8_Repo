@@ -22,7 +22,7 @@ app.listen(PORT, () => {
 
 
 mongoose
-  .connect("mongodb://amremad2210_db_user:aeFc1nIIaaZU5e5l@ac-gkggdbw-shard-00-00.vltzyqw.mongodb.net:27017,ac-gkggdbw-shard-00-01.vltzyqw.mongodb.net:27017,ac-gkggdbw-shard-00-02.vltzyqw.mongodb.net:27017/courseDB?ssl=true&replicaSet=atlas-pk3qd3-shard-0&authSource=admin&appName=Cluster0")
+  .connect("")
   .then(() => {
     console.log("MongoDB connected");
 
